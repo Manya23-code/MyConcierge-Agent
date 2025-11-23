@@ -1,0 +1,97 @@
+{
+    "New York Trip Itinerary": {
+        "total_cost": 1190,
+        "hotel": {
+            "price_per_night": 100,
+            "nights": 2,
+            "name": "Hotel Beta"
+        },
+        "budget": 3000,
+        "flights": {
+            "outbound": {
+                "airline": "AirB",
+                "date": "2023-11-03",
+                "price": 450
+            },
+            "return": {
+                "airline": "AirB",
+                "price": 450,
+                "date": "2023-11-05"
+            }
+        },
+        "activities": [
+            {
+                "name": "Museum Visit",
+                "price": 30,
+                "date": "2023-11-03"
+            },
+            {
+                "date": "2023-11-04",
+                "name": "Museum Visit",
+                "price": 30
+            },
+            {
+                "price": 30,
+                "date": "2023-11-05",
+                "name": "Museum Visit"
+            }
+        ]
+    },
+    "paris_trip_itinerary_2025": "\nParis Trip Itinerary\n\n*   Destination: Paris\n*   Departure Date: November 25, 2025\n*   Total Budget: $3000\n*   Remaining Budget: $2200\n\nFlight Details:\n*   Airline: AirB\n*   Departure from Delhi: November 25, 2025, 12:00\n*   Arrival in Paris: November 25, 2025, 21:00\n*   Duration: 9 hours\n*   Cost: $450\n\nAccommodation Details:\n*   Hotel: Hotel Beta\n*   Check-in: November 25, 2025\n*   Check-out: November 27, 2025\n*   Price: $100 per night for 3 nights\n*   Total Hotel Cost: $300\n\nActivities:\n*   November 26, 2025: City Tour\n    *   Duration: 3 hours\n    *   Cost: $50\n",
+    "last_refined_itinerary": {
+        "activities": [
+            {
+                "name": "Museum Visit",
+                "price": 30,
+                "duration": "2h"
+            },
+            {
+                "duration": "3h",
+                "price": 50,
+                "name": "City Tour"
+            }
+        ],
+        "flight": {
+            "duration": "9h",
+            "price": 450,
+            "airline": "AirB",
+            "arrival": "21:00",
+            "departure": "12:00"
+        },
+        "total_cost": 830,
+        "remaining_budget": 3170,
+        "hotel": {
+            "price_per_night": 100,
+            "name": "Hotel Beta",
+            "rating": 4
+        }
+    },
+    "itinerary_paris": {
+        "flight": {
+            "price": 450,
+            "departure": "12:00",
+            "arrival": "21:00",
+            "duration": "9h",
+            "airline": "AirB"
+        },
+        "total_cost": 830,
+        "hotel": {
+            "price_per_night": 100,
+            "name": "Hotel Beta",
+            "rating": 4
+        },
+        "activities": [
+            {
+                "name": "Museum Visit",
+                "duration": "2h",
+                "price": 30
+            },
+            {
+                "price": 50,
+                "name": "City Tour",
+                "duration": "3h"
+            }
+        ],
+        "remaining_budget": 3170
+    }
+}
